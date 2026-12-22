@@ -1,0 +1,605 @@
+.page {
+  min-height: 100vh;
+  padding: 42px 20px 90px;
+  background: #f7f8f3;
+  color: #263b2e;
+}
+
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 26px;
+  color: #376b49;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: #204d32;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(320px, 0.85fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.mainColumn {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+
+.imagePanel {
+  position: relative;
+  display: flex;
+  min-height: 350px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e4e9df;
+  border-radius: 20px;
+  background: #e4efd9;
+}
+
+.heroImage {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.imagePlaceholder {
+  display: flex;
+  min-height: 350px;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #e9f1df, #dce9cf);
+  color: #466b45;
+}
+
+.imagePlaceholder span {
+  font-size: 82px;
+}
+
+.imagePlaceholder strong {
+  font-size: 21px;
+}
+
+.imagePlaceholder small {
+  color: #71836c;
+}
+
+.status {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statusOpen {
+  background: #e3f3e4;
+  color: #28613b;
+}
+
+.statusOther {
+  background: #f0eee4;
+  color: #746b45;
+}
+
+.detailsCard,
+.farmerCard,
+.orderCard,
+.notice {
+  border: 1px solid #e7ebe3;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgb(35 60 39 / 4%);
+}
+
+.detailsCard {
+  padding: 30px;
+}
+
+.category {
+  margin-bottom: 10px;
+  color: #66845a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.detailsCard h1 {
+  margin: 0;
+  color: #263b2e;
+  font-size: clamp(27px, 4vw, 36px);
+  line-height: 1.2;
+}
+
+.description {
+  margin: 16px 0 22px;
+  color: #788078;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #54765a;
+}
+
+.location > span {
+  font-size: 25px;
+}
+
+.location div {
+  display: grid;
+  gap: 3px;
+}
+
+.location strong {
+  color: #394c3d;
+  font-size: 14px;
+}
+
+.location small {
+  color: #879087;
+  font-size: 12px;
+}
+
+.divider,
+.formDivider {
+  height: 1px;
+  margin: 25px 0;
+  background: #e9ede7;
+}
+
+.detailsCard h2 {
+  margin: 0 0 18px;
+  color: #304535;
+  font-size: 19px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.infoItem {
+  display: grid;
+  gap: 7px;
+  padding: 15px;
+  border: 1px solid #edf0e9;
+  border-radius: 12px;
+  background: #fbfcf9;
+}
+
+.infoItem span {
+  color: #899188;
+  font-size: 12px;
+}
+
+.infoItem strong {
+  color: #354e3a;
+  font-size: 15px;
+}
+
+.stockSection {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e9ede7;
+}
+
+.stockHeading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #50634f;
+  font-size: 13px;
+}
+
+.stockHeading span {
+  color: #71816d;
+}
+
+.stockTrack {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #edf0e9;
+}
+
+.stockTrack span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #6c9b62;
+}
+
+.stockSection > small {
+  display: block;
+  margin-top: 9px;
+  color: #899188;
+  font-size: 12px;
+}
+
+.farmerCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+}
+
+.farmerAvatar {
+  display: flex;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e9f1e3;
+  color: #4d7448;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.farmerCard span {
+  color: #8a9387;
+  font-size: 12px;
+}
+
+.farmerCard h2 {
+  margin: 5px 0 7px;
+  color: #354b39;
+  font-size: 17px;
+}
+
+.farmerCard p {
+  margin: 0 0 7px;
+  color: #7c857a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.farmerCard small {
+  color: #6d806b;
+  font-size: 12px;
+}
+
+.orderColumn {
+  position: sticky;
+  top: 25px;
+  display: grid;
+  gap: 17px;
+}
+
+.orderCard {
+  padding: 26px;
+}
+
+.orderEyebrow {
+  color: #6a895f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.price strong {
+  color: #28613e;
+  font-size: 34px;
+}
+
+.price span {
+  color: #8c9589;
+  font-size: 13px;
+}
+
+.orderIntro {
+  margin: 12px 0 22px;
+  color: #7c857b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.orderForm {
+  display: grid;
+  gap: 11px;
+}
+
+.orderForm label {
+  margin-top: 7px;
+  color: #465b48;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.orderForm input,
+.orderForm textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid #dfe6dc;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #334638;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.orderForm input:focus,
+.orderForm textarea:focus {
+  border-color: #65936a;
+  box-shadow: 0 0 0 3px rgb(101 147 106 / 12%);
+}
+
+.orderForm textarea {
+  resize: vertical;
+}
+
+.orderForm input::placeholder,
+.orderForm textarea::placeholder {
+  color: #a2aaa0;
+}
+
+.fieldHint {
+  color: #8a9387;
+  font-size: 11px;
+}
+
+.inlineError {
+  margin: 0;
+  color: #bd4545;
+  font-size: 12px;
+}
+
+.totalBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px solid #e1eadc;
+  border-radius: 11px;
+  background: #f5f9f1;
+}
+
+.totalBox span {
+  color: #657661;
+  font-size: 13px;
+}
+
+.totalBox strong {
+  color: #2d613d;
+  font-size: 21px;
+}
+
+.orderForm .formDivider {
+  width: 100%;
+  margin: 12px 0 5px;
+}
+
+.orderForm h3 {
+  margin: 0 0 3px;
+  color: #354b39;
+  font-size: 16px;
+}
+
+.submitButton,
+.primaryButton {
+  display: flex;
+  width: 100%;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: #285d3b;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.submitButton:hover:not(:disabled),
+.primaryButton:hover {
+  transform: translateY(-1px);
+  background: #1f4c30;
+}
+
+.submitButton:disabled {
+  background: #a5b4a3;
+  cursor: not-allowed;
+}
+
+.secureNote {
+  margin: 3px 0 0;
+  color: #879187;
+  font-size: 11px;
+  text-align: center;
+}
+
+.errorMessage,
+.successMessage {
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.errorMessage {
+  border: 1px solid #f0d1d1;
+  background: #fff4f4;
+  color: #a63c3c;
+}
+
+.successMessage {
+  border: 1px solid #d7e9d4;
+  background: #f1f9ef;
+  color: #35683b;
+}
+
+.unavailable {
+  padding: 16px;
+  border: 1px solid #f0e5c9;
+  border-radius: 11px;
+  background: #fffaf0;
+}
+
+.unavailable strong {
+  color: #8b6b2e;
+  font-size: 14px;
+}
+
+.unavailable p {
+  margin: 7px 0 0;
+  color: #8c8068;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.notice {
+  padding: 20px;
+  background: #f0f5eb;
+}
+
+.notice strong {
+  color: #436342;
+  font-size: 14px;
+}
+
+.notice p {
+  margin: 8px 0 0;
+  color: #74816e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.statePage {
+  display: flex;
+  min-height: 70vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: #f7f8f3;
+  color: #344b38;
+  text-align: center;
+}
+
+.statePage h2 {
+  margin: 20px 0 7px;
+  font-size: 23px;
+}
+
+.statePage p {
+  max-width: 420px;
+  margin: 0 0 20px;
+  color: #818a7f;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.stateIcon {
+  display: flex;
+  width: 54px;
+  height: 54px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f8e8e5;
+  color: #a84a3d;
+  font-size: 25px;
+}
+
+.spinner {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #e1e9dc;
+  border-top-color: #3b7548;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .orderColumn {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 25px 14px 60px;
+  }
+
+  .imagePanel,
+  .imagePlaceholder {
+    min-height: 240px;
+  }
+
+  .heroImage {
+    height: 260px;
+  }
+
+  .detailsCard,
+  .orderCard {
+    padding: 21px;
+  }
+
+  .infoGrid {
+    gap: 10px;
+  }
+
+  .infoItem {
+    padding: 12px;
+  }
+
+  .farmerCard {
+    padding: 19px;
+  }
+}
