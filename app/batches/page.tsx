@@ -212,7 +212,7 @@ export default function BatchesPage() {
         <div className={styles.heroOverlay}>
           <div className={styles.container}>
             {/* Navigation */}
-            <nav className={styles.heroNav}>
+            {/* <nav className={styles.heroNav}>
               <Link href="/" className={styles.heroBrand}>
                 🌿 Krishi<span>Haat</span>
               </Link>
@@ -242,7 +242,7 @@ export default function BatchesPage() {
                   Get Started
                 </Link>
               </div>
-            </nav>
+            </nav> */}
 
             <span className={styles.eyebrow}>
               FRESH HARVESTS · DIRECT FROM FARMERS
